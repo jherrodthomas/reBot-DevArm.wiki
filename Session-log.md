@@ -14,6 +14,7 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ### 2026-10-23
 
+- [#2](https://github.com/jherrodthomas/reBot-DevArm/pull/2) Wiki: header uses upstream's own image of the arm
 - [#1](https://github.com/jherrodthomas/reBot-DevArm/pull/1) Assurance record for the fork: register, plans, process model, safety case, hazard scenes on the CAD, a standards tour in the wiki, README and CI
 
 ### 2026-04-23
