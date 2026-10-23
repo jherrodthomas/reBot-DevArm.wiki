@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-labelledby="t d">
+<title id="t">What a change goes through before it is merged</title>
+<desc id="d">A pull request is classified into SR-A (5 patterns), SR-Q (3 patterns), SR-T (12 patterns) or not safety-relevant; a safety-relevant one carries rationale, impact analysis, verification and record updates; 2 workflows check it; a person reviews and merges.</desc>
+<rect x="0" y="0" width="1280" height="780" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1280" height="100" rx="0" fill="#E8F0F2"/>
+<text x="40" y="38" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F2A33A" text-anchor="start" letter-spacing="1" style="text-transform:uppercase">reBot-DevArm assurance · contributing</text>
+<text x="40" y="76" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#122026" text-anchor="start">What a change goes through before it is merged</text>
+<text x="1240" y="52" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="end">Generated from safety-relevant-paths.txt and .github/workflows/</text>
+<text x="1240" y="72" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="end">rendered at each wiki sync</text>
+<text x="40" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E6A73" text-anchor="start" letter-spacing="0.6">1 · A PULL REQUEST</text>
+<text x="238" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E6A73" text-anchor="start" letter-spacing="0.6">2 · CLASSIFIED BY PATHS</text>
+<text x="516" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E6A73" text-anchor="start" letter-spacing="0.6">3 · MUST CARRY, IF SAFETY-RELEVANT</text>
+<text x="774" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E6A73" text-anchor="start" letter-spacing="0.6">4 · 2 WORKFLOWS CHECK IT</text>
+<text x="1052" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E6A73" text-anchor="start" letter-spacing="0.6">5 · A PERSON REVIEWS</text>
+<line x1="214" y1="440" x2="226" y2="440" stroke="#4E6A73" stroke-width="2"/><polygon points="226,435 234,440 226,445" fill="#4E6A73"/>
+<line x1="492" y1="440" x2="504" y2="440" stroke="#4E6A73" stroke-width="2"/><polygon points="504,435 512,440 504,445" fill="#4E6A73"/>
+<line x1="750" y1="440" x2="762" y2="440" stroke="#4E6A73" stroke-width="2"/><polygon points="762,435 770,440 762,445" fill="#4E6A73"/>
+<line x1="1028" y1="440" x2="1040" y2="440" stroke="#4E6A73" stroke-width="2"/><polygon points="1040,435 1048,440 1040,445" fill="#4E6A73"/>
+<rect x="40" y="150" width="170" height="574" rx="8" fill="#FFFFFF" stroke="#D3DDE2" stroke-width="1"/>
+<text x="54" y="182" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#122026" text-anchor="start">against</text>
+<text x="54" y="204" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#122026" text-anchor="start">main</text>
+<text x="54" y="234" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">Branch from it, open</text>
+<text x="54" y="253.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">the pull request</text>
+<text x="54" y="273.2" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">against it. Code</text>
+<text x="54" y="292.8" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">changes go to the</text>
+<text x="54" y="312.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">forked platform</text>
+<text x="54" y="332" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">repositories; this</text>
+<text x="54" y="351.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">one holds the</text>
+<text x="54" y="371.2" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">record.</text>
+<text x="54" y="670" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">Reviews of the</text>
+<text x="54" y="689.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">analyses count as</text>
+<text x="54" y="709.2" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">much as code.</text>
+<rect x="238" y="150" width="250" height="144" rx="8" fill="#FBF3E3" stroke="#F2A33A" stroke-width="2"/>
+<text x="250" y="174" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#122026" text-anchor="start">SR-A</text>
+<text x="476" y="174" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4E6A73" text-anchor="end">5 patterns</text>
+<text x="250" y="196" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">Safety-related parts of the</text>
+<text x="250" y="216" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">control system: the safety-chain</text>
+<text x="250" y="236" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">design files, the controller</text>
+<text x="250" y="256" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">safety layer, the safety</text>
+<text x="250" y="276" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">parameter sets</text>
+<rect x="238" y="302" width="250" height="144" rx="8" fill="#FFFFFF" stroke="#5F8F99" stroke-width="1"/>
+<text x="250" y="326" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#122026" text-anchor="start">SR-Q</text>
+<text x="476" y="326" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4E6A73" text-anchor="end">3 patterns</text>
+<text x="250" y="348" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">Functional layers that feed</text>
+<text x="250" y="368" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">hazards or configure limits: the</text>
+<text x="250" y="388" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">forked SDK and ROS 2 driver, the</text>
+<text x="250" y="408" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">policy runtime integration, the</text>
+<text x="250" y="428" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">hardware record</text>
+<rect x="238" y="454" width="250" height="104" rx="8" fill="#FFFFFF" stroke="#5F8F99" stroke-width="1"/>
+<text x="250" y="478" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#122026" text-anchor="start">SR-T</text>
+<text x="476" y="478" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4E6A73" text-anchor="end">12 patterns</text>
+<text x="250" y="500" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">Build, test, CI, toolchain or</text>
+<text x="250" y="520" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">dependency configuration that</text>
+<text x="250" y="540" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">changes evidence or binaries</text>
+<rect x="238" y="566" width="250" height="64" rx="8" fill="#F4F3EF" stroke="#B9CFD4" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="250" y="590" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#4E6A73" text-anchor="start">NSR</text>
+<text x="250" y="612" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">Everything else: the standard route</text>
+<rect x="516" y="150" width="230" height="62" rx="8" fill="#FFFFFF" stroke="#D3DDE2" stroke-width="1"/>
+<text x="528" y="178" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F2A33A" text-anchor="start">1</text>
+<text x="554" y="174" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#122026" text-anchor="start">Rationale.</text>
+<text x="554" y="194" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">What it does and why.</text>
+<rect x="516" y="220" width="230" height="162" rx="8" fill="#FFFFFF" stroke="#D3DDE2" stroke-width="1"/>
+<text x="528" y="248" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F2A33A" text-anchor="start">2</text>
+<text x="554" y="244" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#122026" text-anchor="start">Impact analysis.</text>
+<text x="554" y="264" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">Which hazards, safety</text>
+<text x="554" y="284" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">functions, requirements</text>
+<text x="554" y="304" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">and assumptions it</text>
+<text x="554" y="324" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">touches. "None" is a</text>
+<text x="554" y="344" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">valid answer, with a</text>
+<text x="554" y="364" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">reason.</text>
+<rect x="516" y="390" width="230" height="102" rx="8" fill="#FFFFFF" stroke="#D3DDE2" stroke-width="1"/>
+<text x="528" y="418" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F2A33A" text-anchor="start">3</text>
+<text x="554" y="414" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#122026" text-anchor="start">Verification.</text>
+<text x="554" y="434" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">The tests or analyses</text>
+<text x="554" y="454" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">that show it is correct,</text>
+<text x="554" y="474" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">and their results.</text>
+<rect x="516" y="500" width="230" height="102" rx="8" fill="#FFFFFF" stroke="#D3DDE2" stroke-width="1"/>
+<text x="528" y="528" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F2A33A" text-anchor="start">4</text>
+<text x="554" y="524" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#122026" text-anchor="start">Record updates.</text>
+<text x="554" y="544" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">The affected work</text>
+<text x="554" y="564" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">products, every generator</text>
+<text x="554" y="584" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">re-run.</text>
+<rect x="774" y="150" width="250" height="574" rx="8" fill="#FFFFFF" stroke="#D3DDE2" stroke-width="1"/>
+<text x="786" y="174" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#122026" text-anchor="start">assurance</text>
+<text x="786" y="191" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4E6A73" text-anchor="start">register, process model, figures, links, tables</text>
+<line x1="786" y1="200" x2="1012" y2="200" stroke="#E3E0D8"/>
+<text x="786" y="222" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#122026" text-anchor="start">wiki</text>
+<text x="786" y="239" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4E6A73" text-anchor="start">pages, links, infographics</text>
+<line x1="786" y1="248" x2="1012" y2="248" stroke="#E3E0D8"/>
+<rect x="1052" y="150" width="188" height="574" rx="8" fill="#E8F0F2"/>
+<text x="1066" y="182" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#122026" text-anchor="start">Merged by the</text>
+<text x="1066" y="204" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#122026" text-anchor="start">maintainer</text>
+<text x="1066" y="234" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">Never by the author of</text>
+<text x="1066" y="253.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">a work product. With</text>
+<text x="1066" y="273.2" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">one maintainer, I1</text>
+<text x="1066" y="292.8" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">review needs an</text>
+<text x="1066" y="312.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">external reviewer.</text>
+<line x1="1066" y1="574" x2="1226" y2="574" stroke="#2B4066"/>
+<text x="1066" y="596" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F2A33A" text-anchor="start" letter-spacing="0.6">WHAT CI CANNOT DO</text>
+<text x="1066" y="618" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">Accept evidence. A</text>
+<text x="1066" y="637.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">green run can be</text>
+<text x="1066" y="657.2" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">evidence; only a</text>
+<text x="1066" y="676.8" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">review record by the</text>
+<text x="1066" y="696.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">named independent</text>
+<text x="1066" y="716" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#122026" text-anchor="start">reviewer accepts it.</text>
+<line x1="0" y1="740" x2="1280" y2="740" stroke="#D3DDE2"/>
+<text x="40" y="764" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4E6A73" text-anchor="start">Classes and pattern counts from WP-P-01; the four requirements from CONTRIBUTING.md; workflows from their files' names and triggers.</text>
+<text x="1240" y="764" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4E6A73" text-anchor="end">tools/wiki/infographics.py</text>
+<rect x="0.5" y="0.5" width="1279" height="779" rx="0" fill="none" stroke="#D3DDE2" stroke-width="1"/>
+</svg>
