@@ -12,6 +12,10 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ## Merged pull requests
 
+### 2026-11-01
+
+- [#3](https://github.com/jherrodthomas/reBot-DevArm/pull/3) README: the assurance section opens with the real arm, not the drawn emblem
+
 ### 2026-10-23
 
 - [#2](https://github.com/jherrodthomas/reBot-DevArm/pull/2) Wiki: header uses upstream's own image of the arm
