@@ -14,6 +14,7 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ### 2026-11-01
 
+- [#9](https://github.com/jherrodthomas/reBot-DevArm/pull/9) G0: the fifteen governance skeletons written to Draft; two questions for the lead
 - [#8](https://github.com/jherrodthomas/reBot-DevArm/pull/8) Concept: the lead's answers written in; every hazard re-rated for OE-1
 - [#7](https://github.com/jherrodthomas/reBot-DevArm/pull/7) Decisions: batch 2 answered on the inbox page
 - [#6](https://github.com/jherrodthomas/reBot-DevArm/pull/6) WP-H-02 v0.1: the bench E-stop chain designed
