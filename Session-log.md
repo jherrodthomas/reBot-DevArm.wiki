@@ -14,6 +14,7 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ### 2026-11-01
 
+- [#4](https://github.com/jherrodthomas/reBot-DevArm/pull/4) Decisions: batch 1 answered (all recommendations), batch 2 opened
 - [#3](https://github.com/jherrodthomas/reBot-DevArm/pull/3) README: the assurance section opens with the real arm, not the drawn emblem
 
 ### 2026-10-23
