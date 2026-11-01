@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-labelledby="t d">
 <title id="t">The work product register at a glance</title>
-<desc id="d">90 work products registered: 76 Skeleton, 14 Draft. Per gate: G0 21; G1 14; G2 13; G3 18; G4 9; G5 13; G6 2.</desc>
+<desc id="d">90 work products registered: 75 Skeleton, 15 Draft. Per gate: G0 21; G1 14; G2 13; G3 18; G4 9; G5 13; G6 2.</desc>
 <rect x="0" y="0" width="1280" height="520" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="0" width="1280" height="100" rx="0" fill="#E8F0F2"/>
 <text x="40" y="38" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F2A33A" text-anchor="start" letter-spacing="1" style="text-transform:uppercase">reBot-DevArm assurance · work product register</text>
@@ -14,9 +14,9 @@
 <text x="40" y="307.2" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">process maps are generated from the same</text>
 <text x="40" y="326.8" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4E6A73" text-anchor="start">rows</text>
 <rect x="40" y="364.4" width="14" height="14" rx="3" fill="#B9CFD4"/>
-<text x="64" y="376.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#122026" text-anchor="start">76 Skeleton</text>
+<text x="64" y="376.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#122026" text-anchor="start">75 Skeleton</text>
 <rect x="40" y="390.4" width="14" height="14" rx="3" fill="#F2A33A"/>
-<text x="64" y="402.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#122026" text-anchor="start">14 Draft</text>
+<text x="64" y="402.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#122026" text-anchor="start">15 Draft</text>
 <text x="40" y="432.4" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4E6A73" text-anchor="start">Nothing is in review, approved or baselined.</text>
 <text x="380" y="150" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#122026" text-anchor="start">Work products needed by each gate (first gate of a living work product)</text>
 <text x="380" y="195" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#122026" text-anchor="start">G0</text>
@@ -36,9 +36,11 @@
 <text x="659.048" y="282" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#122026" text-anchor="middle">13</text>
 <text x="900.095" y="283" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#4E6A73" text-anchor="start">13</text>
 <text x="380" y="327" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#122026" text-anchor="start">G3</text>
-<rect x="430" y="304" width="634.286" height="34" rx="3" fill="#B9CFD4"/>
-<text x="747.143" y="326" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#122026" text-anchor="middle">18</text>
-<text x="1076.29" y="327" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#4E6A73" text-anchor="start">18</text>
+<rect x="430" y="304" width="599.048" height="34" rx="3" fill="#B9CFD4"/>
+<text x="729.524" y="326" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#122026" text-anchor="middle">17</text>
+<rect x="1031.05" y="304" width="35.2381" height="34" rx="3" fill="#F2A33A"/>
+<text x="1048.67" y="326" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#122026" text-anchor="middle">1</text>
+<text x="1078.29" y="327" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#4E6A73" text-anchor="start">18</text>
 <text x="380" y="371" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#122026" text-anchor="start">G4</text>
 <rect x="430" y="348" width="317.143" height="34" rx="3" fill="#B9CFD4"/>
 <text x="588.571" y="370" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#122026" text-anchor="middle">9</text>

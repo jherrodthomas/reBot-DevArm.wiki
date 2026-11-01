@@ -14,6 +14,7 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ### 2026-11-01
 
+- [#6](https://github.com/jherrodthomas/reBot-DevArm/pull/6) WP-H-02 v0.1: the bench E-stop chain designed
 - [#5](https://github.com/jherrodthomas/reBot-DevArm/pull/5) README: the fork's own page from the first line; upstream linked, not copied
 - [#4](https://github.com/jherrodthomas/reBot-DevArm/pull/4) Decisions: batch 1 answered (all recommendations), batch 2 opened
 - [#3](https://github.com/jherrodthomas/reBot-DevArm/pull/3) README: the assurance section opens with the real arm, not the drawn emblem
